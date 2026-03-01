@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="main-heading">Image Gallery</h1>
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+        <button onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('web')">Web Dev</button>
+        <button onclick="filterImages('ai')">AI</button>
+        <button onclick="filterImages('cyber')">Cyber Security</button>
+        <button onclick="filterImages('cloud')">Cloud</button>
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery">
+        <!-- Web -->
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" class="web">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6" class="web">
+
+        <!-- Artificial Intelligence -->
+        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995" class="ai">
+        <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485" class="ai">
+
+        <!-- Cyber Security -->
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b" class="cyber">
+        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3" class="cyber">
+
+        <!-- Cloud -->
+        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8" class="cloud">
+        
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="close" onclick="closeLightbox()">×</span>
+        <button class="nav prev" onclick="prevImage()">❮</button>
+        <img id="lightbox-img">
+        <button class="nav next" onclick="nextImage()">❯</button>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
